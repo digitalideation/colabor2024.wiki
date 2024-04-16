@@ -1,7 +1,5 @@
 # Briefing praktische Arbeit 
-Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt/aufführt. Im Laufe der Umsetzung sollen jedoch individuelle Varianten entworfen werden. <br/>
-Beispiel:<br/>
-https://jannasanu.netlify.app/<br/>
+Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt/aufführt.  <br/>
 
 ## Individuelle Online-Prozessgalerie
 Erstelle individuell eine webbasierte Prozessgalerie, auf der du täglich deine Code-Skizzen, Inspirationen, Notizen, Varianten der gemeinsamen Übungen veröffentlichst. Die Prozessgalerie soll dir selber als Ressource dienen und du sollst sie so strukturieren, damit du zu einem späteren Zeitpunkt darauf zurückgreifen kannst. Die individuelle Prozessgalerie enthält daneben auch einen Link/Verweis oder eine Integration der Resultate der 4 Sprints an denen du beteiligt warst. <br/>
@@ -9,6 +7,7 @@ Die gesammelten Prozessgalerien werden in der Abschlussausstellung gezeigt werde
 Beispiele: <br/>
 * https://ida2021-staging.netlify.app/surya_schmid/process/
 * https://annakleger.netlify.app/ 
+3 https://jannasanu.netlify.app/<br/>
 
 ## 4 Sprints in Gruppen
 Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst uns mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet das für die Schlussabgabe. Das kann auch heissen, dass ihr das Medium wechselt.
