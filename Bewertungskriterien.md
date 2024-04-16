@@ -1,6 +1,6 @@
 # Bewertungskriterien
 
-* Recherche und Entwurfsprozess (Exploration des Mediums, Originalität der Ansätze, Grad der Reflexion bei Prozessdokumentation)
+* Recherche und Entwurfsprozess (Intensität der Exploration des Mediums, Originalität der Ansätze, Fähigkeit zur Aneignung, Grad der Reflexion bei Prozessdokumentation)
  
 * Eigenständigkeit bei gestalterischer und technischer Umsetzung
  
