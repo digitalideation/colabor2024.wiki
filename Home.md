@@ -1,5 +1,5 @@
 # Briefing praktische Arbeit 
-Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt/aufführt.  <br/>
+Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt.  <br/>
 
 ## Individuelle Online-Prozessgalerie
 Erstelle individuell eine webbasierte Prozessgalerie, auf der du täglich deine Code-Skizzen, Inspirationen, Notizen, Varianten der gemeinsamen Übungen veröffentlichst. Die Prozessgalerie soll dir selber als Ressource dienen und du sollst sie so strukturieren, damit du zu einem späteren Zeitpunkt darauf zurückgreifen kannst. Die individuelle Prozessgalerie enthält daneben auch einen Link/Verweis oder eine Integration der Resultate der 4 Sprints an denen du beteiligt warst. <br/>
@@ -10,8 +10,9 @@ Beispiele: <br/>
 * https://www.snacki-snack.xyz/sleep/final/about.html
 
 ## 4 Sprints in Gruppen
-Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet den Ansatz für die Schlussabgabe. Das kann auch heissen, dass ihr das Medium wechselt.
-
+Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. 
+Pro Sprint erarbeitet ihr in Gruppen ein gemeinsames Konzept, das ihr adäquat umsetzt. Code, Regeln und Algorithmen sollen dabei eingesetzt werden, es kann aber bedeuten, dass ihr für die Finalisierung das Medium wechselt.
+In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet den Ansatz für die Schlussabgabe. Dabei sollt an Fragen zur angemessenen Präsentation und Vermittlung arbeiten.
 
 # Briefing schrifliche Arbeit 
  
