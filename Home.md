@@ -1,3 +1,6 @@
+## Live Agenda :calendar:
+<a href="https://[docs.google.com/spreadsheets/d/1hHPUcmmxsybYDI1_6r7nv_hVpV81eu1qJuDJ2n4ghBs/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1n-JCZhJsKEGC1vHl87fq06N64-b8CSv_PxTJTCob_DA/edit?usp=sharing)" target="_blank">Link zu Agenda (Check for Updates)</a>
+
 # Briefing praktische Arbeit 
 Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt.  <br/>
 
