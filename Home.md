@@ -14,7 +14,7 @@ Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt für
 
 Pro Sprint erarbeitet ihr in Gruppen ein gemeinsames Konzept, das ihr adäquat umsetzt. Code, Regeln und Algorithmen sollen dabei eingesetzt werden, es kann aber bedeuten, dass ihr für die Finalisierung das Medium wechselt.
 
-In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet den Ansatz für die Schlussabgabe. Dabei sollt ihr an Fragen zur angemessenen Präsentation und Vermittlung arbeiten.
+In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet den Ansatz für die Schlussabgabe. Dabei sollt ihr auch an Fragen zur angemessenen Präsentation und Vermittlung arbeiten.
 
 # Briefing schrifliche Arbeit 
  
