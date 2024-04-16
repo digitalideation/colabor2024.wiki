@@ -13,7 +13,7 @@ Beispiele: <br/>
 * https://www.snacki-snack.xyz/sleep/final/about.html
 
 ## 4 Sprints in Gruppen
-Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. 
+Bei Sprint 1 dienen euch Werke der frühen Computergrafik und -kunst als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. 
 
 Pro Sprint erarbeitet ihr in Gruppen ein gemeinsames Konzept, das ihr adäquat umsetzt. Code, Regeln und Algorithmen sollen dabei eingesetzt werden, es kann aber bedeuten, dass ihr für die Finalisierung das Medium wechselt.
 
