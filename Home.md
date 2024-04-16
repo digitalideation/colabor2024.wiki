@@ -1,7 +1,7 @@
 ## Live Agenda :calendar:
 <a href="https://[docs.google.com/spreadsheets/d/1hHPUcmmxsybYDI1_6r7nv_hVpV81eu1qJuDJ2n4ghBs/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1n-JCZhJsKEGC1vHl87fq06N64-b8CSv_PxTJTCob_DA/edit?usp=sharing)" target="_blank">Link zu Agenda (Check for Updates)</a>
 
-## Discord Server 
+## Discord Server :question: :speech_balloon:
 <a href="https://discord.gg/qW2Z6ATMKe">Join our Discord Server</a>
 
 # Briefing praktische Arbeit 
