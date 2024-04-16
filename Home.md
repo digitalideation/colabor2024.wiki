@@ -3,11 +3,11 @@ Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet
 
 ## Individuelle Online-Prozessgalerie
 Erstelle individuell eine webbasierte Prozessgalerie, auf der du täglich deine Code-Skizzen, Inspirationen, Notizen, Varianten der gemeinsamen Übungen veröffentlichst. Die Prozessgalerie soll dir selber als Ressource dienen und du sollst sie so strukturieren, damit du zu einem späteren Zeitpunkt darauf zurückgreifen kannst. Die individuelle Prozessgalerie enthält daneben auch einen Link/Verweis oder eine Integration der Resultate der 4 Sprints an denen du beteiligt warst. <br/>
-Die gesammelten Prozessgalerien werden in der Abschlussausstellung gezeigt werden. <br/>
 Beispiele: <br/>
 * https://ida2021-staging.netlify.app/surya_schmid/process/
 * https://annakleger.netlify.app/ 
-3 https://jannasanu.netlify.app/<br/>
+* https://jannasanu.netlify.app/
+* https://www.snacki-snack.xyz/sleep/final/about.html
 
 ## 4 Sprints in Gruppen
 Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet den Ansatz für die Schlussabgabe. Das kann auch heissen, dass ihr das Medium wechselt.
