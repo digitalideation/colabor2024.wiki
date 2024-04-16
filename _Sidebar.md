@@ -1,4 +1,5 @@
 <ul>
+<li><a href="https://github.com/digitalideation/colabor2024/wiki/">Briefing, Agenda, Kriterien</a></li>
 <li> Sprint1 Generative Gestaltung
   <ul></ul>
 </li>
