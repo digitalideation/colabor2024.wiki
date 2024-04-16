@@ -10,7 +10,7 @@ Beispiele: <br/>
 3 https://jannasanu.netlify.app/<br/>
 
 ## 4 Sprints in Gruppen
-Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst uns mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet das für die Schlussabgabe. Das kann auch heissen, dass ihr das Medium wechselt.
+Bei Sprint 1 dienen euch Werke der frühen Computergrafik als Ausgangspunkt fürs Creative Coding. Ihr beschäftigt euch damit, wie Prinzipien generativer Gestaltung, wie zum Beispiel Zufall und Serialität, das visuelle Ergebnis beeinflussen. Auch Ausgabegeräte spielen eine Rolle und ihr befasst euch mit Alternativen zum Bildschirm und Drucker. Sprint 2 stellt mit Poesie das Schriftliche und Sprachliche ins Zentrum: Wie kann ein Text durch Creative Coding generiert und dargestellt werden? Sprint 3 wiederum legt den Schwerpunkt ganz aufs Klangliche: Hier geht es um die Sichtbarmachung von Sound. In Sprint 4 greift ihr eines der Resultate aus den vorhergehenden Sprints auf und verdichtet das für die Schlussabgabe. Das kann auch heissen, dass ihr das Medium wechselt.
 
 
 # Briefing schrifliche Arbeit 
