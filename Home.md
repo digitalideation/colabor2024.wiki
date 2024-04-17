@@ -1,3 +1,5 @@
+# Organisatorisches
+
 ## Live Agenda :calendar:
 <a href="https://docs.google.com/spreadsheets/d/1n-JCZhJsKEGC1vHl87fq06N64-b8CSv_PxTJTCob_DA/edit?usp=sharing" target="_blank">Link zu Agenda (Check for Updates)</a>
 
@@ -33,5 +35,5 @@ Erläutere dein Resultat von Sprint 3 und beziehe anschliessend zu folgenden Fra
 
 Die Texte für die Ausstellung basieren auf den Texten für die Online-Prozessdokumentation. Die Ausstellungstexte sind an ein breites Publikum gerichtet, beschreiben das Projekt kurz und geben einen Einblick in den Prozess. Sie sollten nicht länger als 400 Wörter sein.
 
-### Bewertungskriterien
+# Bewertungskriterien
 * https://github.com/digitalideation/colabor2024/wiki/Bewertungskriterien
