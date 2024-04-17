@@ -10,7 +10,7 @@
 Ihr arbeitet sowohl individuell als auch in Gruppen (die pro Sprint neu gebildet werden). Individuell experimentiert ihr mit Algorithmen, Regeln, Ästhetik und den gezeigten Verfahren, dadurch erweitert ihr euer gestalterisches Repertoire. In den Gruppen verdichtet ihr Themen, wählt aus und erarbeitet pro Sprint ein gemeinsames Konzept, das ihr adäquat umsetzt.  <br/>
 
 ## Individuelle Online-Prozessgalerie
-Erstelle individuell eine webbasierte Prozessgalerie, auf der du täglich deine Code-Skizzen, Inspirationen, Notizen, Varianten der gemeinsamen Übungen veröffentlichst. Die Prozessgalerie soll dir selber als Ressource dienen und du sollst sie so strukturieren, damit du zu einem späteren Zeitpunkt darauf zurückgreifen kannst. Die individuelle Prozessgalerie enthält daneben auch einen Link/Verweis oder eine Integration der Resultate der 4 Sprints an denen du beteiligt warst. <br/>
+Erstelle individuell eine webbasierte Prozessgalerie, auf der du täglich deine Code-Skizzen, Inspirationen, Notizen, Varianten der gemeinsamen Übungen veröffentlichst. Die Prozessgalerie soll dir selber als Ressource dienen und du sollst sie so strukturieren, damit du zu einem späteren Zeitpunkt darauf zurückgreifen kannst. Die individuelle Prozessgalerie enthält daneben auch einen Link/Verweis oder eine Integration der Resultate der 4 Sprints, an denen du beteiligt warst. <br/>
 Beispiele: <br/>
 * https://ida2021-staging.netlify.app/surya_schmid/process/
 * https://annakleger.netlify.app/ 
