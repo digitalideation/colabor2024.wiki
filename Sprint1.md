@@ -30,7 +30,7 @@ Denkt euch diese erste Zwischenpräsentation mehr als eine Gelegenheit zum Austa
 ## AxiDraw
 * Inkscape Software https://inkscape.org/release/inkscape-1.3.2/ 
 * https://learning.kahlina.ch/Art/AxiDraw%20Tipps.html
-
+* <a href="https://github.com/digitalideation/colabor2024/blob/main/AxiDraw/AxiDraw_Guide_v571.pdf">Guide (PDF)</a>
 
 ## Erklaerungen
 * Sinus, Cosinus https://setosa.io/ev/sine-and-cosine/
