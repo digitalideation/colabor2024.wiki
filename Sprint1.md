@@ -1,10 +1,26 @@
+## Gruppen für Sprint 1
+
+* Krueger Samson, Laurent Steck
+* Valérie Schneider, Lena Heinen
+* Marina Willi, Christina Abgottspon
+* Elias Gemperle, Fiona Zellweger
+* Perla Hoyos Fuentes, Christine Benz
+* Felisha Leutwiler, Mirja di Giacinto
+* Yannic Reust, Lukas Frauenfelder
+* Hannes Salzmann, Dimitri Gadola
+
+https://tinyurl.com/e6fd4289 <br/>
+
+
+
+
 ## Briefing
 Im ersten Sprint werden wir frühe Computerkunst studieren und diese Werke mit p5.js und Webtechnologien nachbilden, um ästhetische, analytische und technische Kenntnisse zu erwerben. Ihr wählt und untersucht in Gruppen ein Werk und entwerft dieses dann von Grund auf neu und entwickelt es in eurer eigenen Form weiter, wobei ihr die Ansätze und Werkzeuge sowie die poetischen und ästhetischen Grundlagen reflektiert. In der Gruppe erarbeitet ihr euch die Strategien und Kenntnisse, um das Werk algorithmisch zu beschreiben und in Code zu übersetzen. Diskutiert, wie das Werk aus heutiger Sicht interpretiert werden kann (z.Bsp. Aspekte der Zeitlichkeit / Variation / Interaktion / Präsentation). Aufgrund dieser Überlegungen erstellt jede Person in der Gruppe ihre eigene Interpretation dieses Werks. <br/>
 
 
 Präsentation/Austausch 7.5. am Nachmittag <br/>
-In der Präsentation gebt ihr Einblick in eure Motivation, dieses Werk auszuwählen, in die Rekonstruktion und in eure Weiterentwicklung, Fragen, Überlegungen. Dazu gehören inhaltliche Aspekte und Einblick in Code/Algorithmen. Jede Person in der Gruppe präsentiert einen Teilbereich. Pro Gruppe max. 10 Minuten.<br/>
-Denkt euch diese erste Zwischenpräsentation mehr als eine Gelegenheit zum Austausch/Teilen innerhalb der Klasse. Interessante Fragen und Diskussionsbeiträge, Darstellung des Vorgehens sind wichtig. <br/>
+In der Präsentation gebt ihr Einblick in eure Motivation, dieses Werk auszuwählen, in die Rekonstruktion und in eure Weiterentwicklung, Fragen, Überlegungen. Dazu gehören inhaltliche Aspekte und Einblick in Code/Algorithmen. Jede Person in der Gruppe präsentiert etwas. Pro Gruppe max. 10 Minuten.<br/>
+Denkt euch diese erste Zwischenpräsentation mehr als eine Gelegenheit zum Austausch/Teilen innerhalb der Klasse. Interessante Fragen und Diskussionsbeiträge, Darstellung des Vorgehens, Reflexion, Relevanz, Anknüpfungspunkte aus euren eigenen Studiengängen sind wichtig. <br/>
 
 
 ## Ressourcen
@@ -27,6 +43,9 @@ Denkt euch diese erste Zwischenpräsentation mehr als eine Gelegenheit zum Austa
 ## Beispiel Export als SVG
 * https://editor.p5js.org/hzuellig/sketches/ewlNSsa3c
 
+## Ml5 Library
+* https://learn.ml5js.org/#/reference/handpose
+
 ## AxiDraw
 * Inkscape Software https://inkscape.org/release/inkscape-1.3.2/ 
 * https://learning.kahlina.ch/Art/AxiDraw%20Tipps.html
@@ -36,10 +55,10 @@ Denkt euch diese erste Zwischenpräsentation mehr als eine Gelegenheit zum Austa
 * Sinus, Cosinus https://setosa.io/ev/sine-and-cosine/
 * Noise https://genekogan.com/code/p5js-perlin-noise/
 * Easing Funktionen: https://easings.net/
-* Oscillation: https://ffd8.github.io/oscillation-sandbox/
+* Oscillation: https://www.pizza-punk.com/oscillation-functions/, https://ffd8.github.io/oscillation-sandbox/
 
 ## Programmierkonzepte 
-Pro Gruppe 5-10 Minuten Einblick mit einem Beispiel. 
+Pro Gruppe 5-10 Minuten Einblick mit einem Beispiel, das mit der Klasse erarbeitet wird. 
 * Loop im Loop
 * Zufall und Noise (Repetition mit eigenen Beispielen)
 * Transformation, Rotation, Skalierung Koordinatensystem 
