@@ -4,8 +4,8 @@
 * Marina Willi, Christina Abgottspon, Laurent Steck
 * Elias Gemperle, Fiona Zellweger
 * Perla Hoyos Fuentes, Christine Benz
-* Felisha Leutwiler, Mirja di Giacinto
-* Yannic Reust, Lukas Frauenfelder, Krueger Samson
+* Felisha Leutwiler, Mirja di Giacinto, Krueger Samson
+* Yannic Reust, Lukas Frauenfelder
 * Hannes Salzmann, Dimitri Gadola
 
 https://tinyurl.com/e6fd4289 <br/>
