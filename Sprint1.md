@@ -1,12 +1,11 @@
 ## Gruppen für Sprint 1
 
-* Krueger Samson, Laurent Steck
 * Valérie Schneider, Lena Heinen
-* Marina Willi, Christina Abgottspon
+* Marina Willi, Christina Abgottspon, Laurent Steck
 * Elias Gemperle, Fiona Zellweger
 * Perla Hoyos Fuentes, Christine Benz
 * Felisha Leutwiler, Mirja di Giacinto
-* Yannic Reust, Lukas Frauenfelder
+* Yannic Reust, Lukas Frauenfelder, Krueger Samson
 * Hannes Salzmann, Dimitri Gadola
 
 https://tinyurl.com/e6fd4289 <br/>
