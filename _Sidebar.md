@@ -2,6 +2,10 @@
 <li><a href="https://github.com/digitalideation/colabor2024/wiki/">Briefing, Agenda, Kriterien</a></li>
 <li> <a href="https://github.com/digitalideation/colabor2024/wiki/Sprint1"> Sprint1 Generative Gestaltung, Briefing, Ressourcen
   </a>
+  <ul>
+  <li><a href="https://github.com/digitalideation/colabor2024/wiki/Bezier">Montag, 6.5. Bézier, Parametrisierung</a></li>
+  
+  </ul>
 </li>
 <li> Sprint2 Generative Poesie
   <ul></ul>

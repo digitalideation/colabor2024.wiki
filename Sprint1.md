@@ -65,3 +65,9 @@ Pro Gruppe 5-10 Minuten Einblick mit einem Beispiel, das mit der Klasse erarbeit
 * Arbeit mit Bildern, Pixelmanipulation
 * Übergänge rechnen (z.Bsp. linear mit lerp, easings)
 * ... (ein Thema eurer Wahl)
+
+
+## Inputs als Video 
+* Basic Umgebung einrichten: https://vimeo.com/941651131
+* Variablen, Randomness, Map, Sinus: https://vimeo.com/941634804
+* Loop, Noise: https://vimeo.com/941652726
