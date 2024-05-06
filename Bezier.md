@@ -40,5 +40,19 @@ colorB = color(212, 17, 56, 110);
 <img src="images/bezier.png" width="600"><br/>
 
 ## Examples 
+* Bezier: https://github.com/digitalideation/colabor2024/blob/main/2024-05-06/bezier.zip
+* Transitions: https://github.com/digitalideation/colabor2024/blob/main/2024-05-06/transitions.zip 
 
-## Tutorials
+## Tutorials Online
+### Felisha, Samson und Mirja
+If, While, For Schleife, Loop, Sinus/ Cosinus und MouseY/MouseX 
+### Marina, Christina, Laurent
+Loop im Loop, colorMode
+### Hannes Salzmann, Dimitri Gadola, Fiona Zellweger
+Transformation, Rotation, Skalierung Koordinatensystem.
+### Elias, Lena, Valerie 
+random, noise und Verschiebung des Koordinatensystems (translate, rotate, push und pop)
+
+### Perla, Christine Pixel
+### Yanni Lukas: Übergänge rechnen mit easings
+
