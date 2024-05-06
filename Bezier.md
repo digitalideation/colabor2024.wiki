@@ -44,13 +44,18 @@ colorB = color(212, 17, 56, 110);
 * Transitions: https://github.com/digitalideation/colabor2024/blob/main/2024-05-06/transitions.zip 
 
 ## Tutorials Online
+(Alle mit PW colabor24)
 ### Felisha, Samson und Mirja
-If, While, For Schleife, Loop, Sinus/ Cosinus und MouseY/MouseX 
+https://vimeo.com/943342100?share=copy 
+(If, While, For Schleife, Loop, Sinus/ Cosinus und MouseY/MouseX)
 ### Marina, Christina, Laurent
+https://vimeo.com/943342144?share=copy 
 Loop im Loop, colorMode
 ### Hannes Salzmann, Dimitri Gadola, Fiona Zellweger
+https://vimeo.com/943342199?share=copy
 Transformation, Rotation, Skalierung Koordinatensystem.
 ### Elias, Lena, Valerie 
+https://vimeo.com/943342476?share=copy 
 random, noise und Verschiebung des Koordinatensystems (translate, rotate, push und pop)
 
 ### Perla, Christine Pixel
