@@ -1,5 +1,5 @@
 # Löchrige Bilder 
-<a href="2010_Original_Rosa-Menkman-Glitch-Studies-Manifesto.pdf" target="_blank">
+<a href="https://github.com/digitalideation/colabor2024/blob/main/HUB/Dither/2010_Original_Rosa-Menkman-Glitch-Studies-Manifesto.pdf" target="_blank">
 Glitch Manifesto, Rosa Menkman</a><br/><br/>
 
 
@@ -16,7 +16,7 @@ Glitch Manifesto, Rosa Menkman</a><br/><br/>
 
 
 ## Sonification, Databending 
-Arbeite durch <a href="Sonification_databending_RAW_files.pdf" target="_blank">das Tutorial von Rosa Menkman</a>. Darin zeigt sie, wie man Bilder als Raw Data speichert, mit einem Sound Algorithmus komprimiert und wieder als Bild öffnet. 
+Arbeite durch <a href="https://github.com/digitalideation/colabor2024/blob/main/HUB/Dither/Sonification_databending_RAW_files.pdf" target="_blank">das Tutorial von Rosa Menkman</a>. Darin zeigt sie, wie man Bilder als Raw Data speichert, mit einem Sound Algorithmus komprimiert und wieder als Bild öffnet. 
 
 ### Tools Glitching
 * https://snorpey.github.io/jpg-glitch/ Quellcode: https://github.com/snorpey/jpg-glitch
