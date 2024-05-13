@@ -48,7 +48,8 @@ Arbeite durch <a href="Sonification_databending_RAW_files.pdf" target="_blank">d
 
 ## Dithering (Floyd-Steinberg)
 (Gute Kenntnisse in p5.js/javascript von Vorteil)<br/>
-
+* https://designforhackers.com/blog/impressionist-color-theory/
+* https://de.wikipedia.org/wiki/Dithering_(Bildbearbeitung)
 * https://de.wikipedia.org/wiki/Floyd-Steinberg-Algorithmus
 * https://www.youtube.com/watch?v=0L2n8Tg2FwI (Daniel Shiffmann)
 * https://editor.p5js.org/hzuellig/sketches/5cVszaGAJ
