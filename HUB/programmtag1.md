@@ -52,4 +52,5 @@ Arbeite durch <a href="Sonification_databending_RAW_files.pdf" target="_blank">d
 * https://de.wikipedia.org/wiki/Floyd-Steinberg-Algorithmus
 * https://www.youtube.com/watch?v=0L2n8Tg2FwI (Daniel Shiffmann)
 * https://editor.p5js.org/hzuellig/sketches/5cVszaGAJ
+* https://github.com/Yyyyaaaannnnoooo/dither
 
