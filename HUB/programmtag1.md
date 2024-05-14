@@ -26,10 +26,8 @@ Arbeite durch <a href="https://github.com/digitalideation/colabor2024/blob/main/
 *** 
 
 ## Copy!
-
 (Basis Kenntnisse in p5.js von Vorteil)<br/>
 * <a href="https://p5js.org/reference/#/p5.Image/copy" target="_blank">copy auf der p5 Referenz</a>
-
 * Ein einfaches p5.js Beispiel zu copy findest du <a href="https://editor.p5js.org/hzuellig/sketches/58wu8M8pt" target="_blank">hier </a> 
 * Mehr Beispiele <a href="http://www.generative-gestaltung.de/2/" target="_blank">Generative Gestaltung, Sektion Bild (Anfang)</a> 
 * Arbeite dich durch das Tutorial zu der <a href="https://timrodenbroeker.de/shiffman-copy/" target="_blank">Copy Function von Daniel Shiffman </a>
@@ -49,7 +47,6 @@ Arbeite durch <a href="https://github.com/digitalideation/colabor2024/blob/main/
 
 ## Dithering (Floyd-Steinberg)
 (Gute Kenntnisse in p5.js/javascript von Vorteil)<br/>
-
 * https://de.wikipedia.org/wiki/Floyd-Steinberg-Algorithmus
 * https://www.youtube.com/watch?v=0L2n8Tg2FwI (Daniel Shiffmann)
 * https://editor.p5js.org/hzuellig/sketches/5cVszaGAJ
