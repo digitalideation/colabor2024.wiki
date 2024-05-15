@@ -9,5 +9,5 @@ Beispiele: <br/>
 
 
 ## Github Pages, Publishing
-* https://vimeo.com/946516106?share=copy (Wie benutzt ihr Github als Publishing Plattform)
+* https://vimeo.com/946516106?share=copy (Wie benutzt ihr Github als Publishing Plattform) PW colabor24
 * HTML Vorlage, https://github.com/digitalideation/colabor2024/blob/main/VorlagePresent.zip
