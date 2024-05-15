@@ -55,4 +55,5 @@ Arbeite durch <a href="https://github.com/digitalideation/colabor2024/blob/main/
 * https://www.youtube.com/watch?v=0L2n8Tg2FwI (Daniel Shiffmann)
 * https://editor.p5js.org/hzuellig/sketches/5cVszaGAJ
 * https://github.com/Yyyyaaaannnnoooo/dither
+* https://surma.dev/things/ditherpunk/
 
