@@ -15,7 +15,7 @@
 </li>
 <li> Prozessdokumentation
   <ul>
-  <li><a href=""></a>
+  <li><a href="https://github.com/digitalideation/colabor2024/wiki/Prozessdokumentation">Ressourcen zur Prozessdokumentation</a>
   </li>
   </ul>
 </li>
